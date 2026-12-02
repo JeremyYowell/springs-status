@@ -1,7 +1,7 @@
 url: https://api.springs.solutions/api/health
-status: up
-code: 200
-responseTime: 795
-lastUpdated: 2026-12-01T11:35:11.572Z
+status: down
+code: 503
+responseTime: 386
+lastUpdated: 2026-12-02T18:02:21.366Z
 startTime: 2026-11-14T19:10:21.979Z
 generator: Upptime <https://github.com/upptime/upptime>
