@@ -63,6 +63,12 @@ sites:
   - name: Forest Flashes (newsletter + games)
     url: https://forestflashes.springs.solutions/puzzle/
     icon: https://springs.solutions/assets/springs-s-mark-64.png
+  - name: Family Sites (our.springs.solutions)
+    url: https://our.springs.solutions/
+    icon: https://our.springs.solutions/favicon.svg
+  - name: Family Sites example page
+    url: https://our.springs.solutions/example/
+    icon: https://our.springs.solutions/favicon.svg
 
 status-website:
   cname: status.springs.solutions
