@@ -1,7 +1,7 @@
 url: https://lotgd.money
-status: up
-code: 200
-responseTime: 435
-lastUpdated: 2026-12-16T10:06:33.681Z
+status: down
+code: 429
+responseTime: 341
+lastUpdated: 2026-12-17T03:05:40.409Z
 startTime: 2026-11-14T19:10:24.822Z
 generator: Upptime <https://github.com/upptime/upptime>
