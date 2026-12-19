@@ -60,6 +60,13 @@ sites:
   - name: LotGD (lotgd.money)
     url: https://lotgd.money
     icon: https://lotgd.money/favicon.ico
+    # 429 = DreamHost's per-IP abuse filter (it sees the real client IP through
+    # Cloudflare) rejecting some GitHub runner IPs on the first request. The app
+    # never sends 429; real outages show as 5xx/52x/timeouts. 2026-12-19.
+    expectedStatusCodes:
+      - 200
+      - 301
+      - 429
   - name: Forest Flashes (newsletter + games)
     url: https://forestflashes.springs.solutions/puzzle/
     icon: https://springs.solutions/assets/springs-s-mark-64.png
